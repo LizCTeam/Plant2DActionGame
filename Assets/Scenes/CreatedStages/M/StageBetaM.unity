@@ -33369,7 +33369,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4035504083227444073, guid: 33440010b1b8d714ca0dbcdc31675db4, type: 3}
       propertyPath: m_NormalizedViewPortRect.y
-      value: 0.050106734
+      value: 0.05015433
       objectReference: {fileID: 0}
     - target: {fileID: 4035504083227444073, guid: 33440010b1b8d714ca0dbcdc31675db4, type: 3}
       propertyPath: m_NormalizedViewPortRect.width
@@ -33377,7 +33377,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 4035504083227444073, guid: 33440010b1b8d714ca0dbcdc31675db4, type: 3}
       propertyPath: m_NormalizedViewPortRect.height
-      value: 0.89978653
+      value: 0.89969134
       objectReference: {fileID: 0}
     - target: {fileID: 5395278569061710109, guid: 33440010b1b8d714ca0dbcdc31675db4, type: 3}
       propertyPath: m_Tiles.Array.size
@@ -558241,11 +558241,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7291390581458763105, guid: 33440010b1b8d714ca0dbcdc31675db4, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -12.5
+      value: -12.68
       objectReference: {fileID: 0}
     - target: {fileID: 7291390581458763105, guid: 33440010b1b8d714ca0dbcdc31675db4, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -2.3
+      value: -2.4
       objectReference: {fileID: 0}
     - target: {fileID: 8283204452139862797, guid: 33440010b1b8d714ca0dbcdc31675db4, type: 3}
       propertyPath: m_SortingOrder
